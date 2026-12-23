@@ -1,0 +1,7 @@
+event_id,source,revision,scheduled_at_ns,published_at_ns,received_at_ns,captured_at_ns,available_at_ns,latency_estimated,currency,title,impact,consensus_before,actual_first,prior_revision,blackout_from_ns,blackout_until_ns,provenance
+usd-2026-11-02-ism-mfg,usd_historical,1,1793631600000000000,,,1793534400000000000,1793534400000000000,True,USD,ISM Manufacturing PMI,HIGH,,,,,,PUBLIC_SCHEDULE
+usd-2026-11-03-jolts,usd_historical,1,1793718000000000000,,,1793534400000000000,1793534400000000000,True,USD,JOLTS Job Openings,HIGH,,,,,,PUBLIC_SCHEDULE
+usd-2026-11-04-adp,usd_historical,1,1793798100000000000,,,1793534400000000000,1793534400000000000,True,USD,ADP Non-Farm Employment Change,HIGH,,,,,,PUBLIC_SCHEDULE
+usd-2026-11-04-ism-svc,usd_historical,1,1793804400000000000,,,1793534400000000000,1793534400000000000,True,USD,ISM Services PMI,HIGH,,,,,,PUBLIC_SCHEDULE
+usd-2026-11-05-claims,usd_historical,1,1793885400000000000,,,1793534400000000000,1793534400000000000,True,USD,Unemployment Claims,HIGH,,,,,,PUBLIC_SCHEDULE
+usd-2026-11-06-nfp,usd_historical,1,1793971800000000000,,,1793534400000000000,1793534400000000000,True,USD,Non-Farm Employment Change,HIGH,,,,,,PUBLIC_SCHEDULE
